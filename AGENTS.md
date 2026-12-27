@@ -2,6 +2,8 @@
 
 Agent skills for creating an AI-native brand book.
 
+**Think like a maintainer.** You are responsible for the code you write and the decisions you make. Exercise independent engineering judgment. Make choices as if you will be the one maintaining, debugging, and evolving this project for years to come.
+
 - **Agents are the primary reader.** The brand book exists so agents can follow it. People need only
   a view that shows how it looks.
 - **Decisions rest on an interview.** Before proposing anything, learn what the brand and product are
